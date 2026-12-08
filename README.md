@@ -74,33 +74,44 @@ Let Ri = Rf = 10 KΩ
 
 **LPF:**
   **CIRCUIT DIAGRAM**
+<img width="1600" height="1200" alt="WhatsApp Image 2026-12-08 at 4 07 09 PM" src="https://github.com/user-attachments/assets/33255dcc-a8d5-40fb-b1af-152c36053f74" />
 
 
   **MODEL GRAPH:**
+<img width="1600" height="1200" alt="WhatsApp Image 2026-12-08 at 4 07 48 PM" src="https://github.com/user-attachments/assets/72ccbdec-834d-4314-a48a-838b61f1bece" />
+<img width="1200" height="1600" alt="WhatsApp Image 2026-12-08 at 4 08 52 PM" src="https://github.com/user-attachments/assets/86446818-811f-46a5-9498-421553f8b0b6" />
 
 
   **TABULATION:**
- 
+ <img width="1200" height="1600" alt="WhatsApp Image 2026-12-08 at 4 09 12 PM" src="https://github.com/user-attachments/assets/db8dd41d-15df-4f24-a632-54d95c05fbae" />
+
 
 
 
 **HPF:**
   **CIRCUIT DIAGRAM**
+<img width="1600" height="1201" alt="WhatsApp Image 2026-12-08 at 4 14 37 PM" src="https://github.com/user-attachments/assets/4c1aeea5-09d4-4443-b503-806595fabe94" />
 
 
   **MODEL GRAPH:**
+<img width="1600" height="1200" alt="WhatsApp Image 2026-12-08 at 4 15 07 PM" src="https://github.com/user-attachments/assets/a7ee8bfc-04a4-4c18-8748-006e1315cf91" />
+<img width="1200" height="1600" alt="WhatsApp Image 2026-12-08 at 4 15 30 PM" src="https://github.com/user-attachments/assets/7bf464c4-118f-4cc8-9f7c-49c8bdc889d4" />
 
 
   **TABULATION:**
+<img width="1200" height="1600" alt="WhatsApp Image 2026-12-08 at 4 15 50 PM" src="https://github.com/user-attachments/assets/30948904-5bbc-4e02-9184-81a5dfdc8620" />
 
   **BPF:**
   **CIRCUIT DIAGRAM**
+<img width="1600" height="1200" alt="WhatsApp Image 2026-12-08 at 4 19 20 PM" src="https://github.com/user-attachments/assets/95e740d2-27da-4047-85f0-026a71bfe2ca" />
 
 
   **MODEL GRAPH:**
+<img width="1200" height="1600" alt="WhatsApp Image 2026-12-08 at 4 19 45 PM" src="https://github.com/user-attachments/assets/6825c1bf-56ca-4e78-ade6-58ce5c05a4e7" />
 
 
   **TABULATION:**
+<img width="1200" height="1600" alt="WhatsApp Image 2026-12-08 at 4 20 11 PM" src="https://github.com/user-attachments/assets/1eeca3bb-ea0c-4c90-a0f2-46eaa7ce0bb3" />
 
 **LT-SPICE Tool:PROCEDURE:**
 •	Double click on LT-Spice icon.
