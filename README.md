@@ -74,33 +74,45 @@ Let Ri = Rf = 10 KΩ
 
 **LPF:**
   **CIRCUIT DIAGRAM**
+<img width="1600" height="1200" alt="WhatsApp Image 2026-12-08 at 4 07 09 PM" src="https://github.com/user-attachments/assets/57068be5-ce56-4209-9f5f-6a67af38dd12" />
 
 
   **MODEL GRAPH:**
+<img width="1600" height="1200" alt="WhatsApp Image 2026-12-08 at 4 07 48 PM" src="https://github.com/user-attachments/assets/885367fb-7fd4-4fc5-b7bd-b3a47887a94f" />
+<img width="1200" height="1600" alt="WhatsApp Image 2026-12-08 at 4 08 52 PM" src="https://github.com/user-attachments/assets/ca06c4a5-8009-4b23-8107-7af9c926bcd4" />
 
 
   **TABULATION:**
- 
+ <img width="1200" height="1600" alt="WhatsApp Image 2026-12-08 at 4 09 12 PM" src="https://github.com/user-attachments/assets/650df8e6-28d9-481f-a4b0-626f031e7c76" />
+
 
 
 
 **HPF:**
   **CIRCUIT DIAGRAM**
+<img width="1600" height="1201" alt="WhatsApp Image 2026-12-08 at 4 14 37 PM" src="https://github.com/user-attachments/assets/d2cfe493-ecdd-4bf7-a373-c92964560878" />
 
 
   **MODEL GRAPH:**
+<img width="1600" height="1200" alt="WhatsApp Image 2026-12-08 at 4 15 07 PM" src="https://github.com/user-attachments/assets/bd5bad5b-dfe8-41ac-8ad7-b88611afba55" />
+<img width="1200" height="1600" alt="WhatsApp Image 2026-12-08 at 4 15 30 PM" src="https://github.com/user-attachments/assets/0dfacc5b-3e3a-41cb-8278-a0717a837df2" />
 
 
   **TABULATION:**
+<img width="1200" height="1600" alt="WhatsApp Image 2026-12-08 at 4 15 50 PM" src="https://github.com/user-attachments/assets/9971d575-7e51-4d46-ba88-258f3d994606" />
 
   **BPF:**
   **CIRCUIT DIAGRAM**
+<img width="1600" height="1200" alt="WhatsApp Image 2026-12-08 at 4 19 20 PM" src="https://github.com/user-attachments/assets/241d3624-d31b-4a31-aa8d-5c12139e00d9" />
 
 
   **MODEL GRAPH:**
+<img width="1200" height="1600" alt="WhatsApp Image 2026-12-08 at 4 19 45 PM" src="https://github.com/user-attachments/assets/64beabde-43ad-4b34-a35d-0429bacafd8b" />
 
 
   **TABULATION:**
+<img width="1200" height="1600" alt="WhatsApp Image 2026-12-08 at 4 20 11 PM" src="https://github.com/user-attachments/assets/61d1d4b7-44cb-47ea-a412-77a66cc5b46c" />
+
 
 **LT-SPICE Tool:PROCEDURE:**
 •	Double click on LT-Spice icon.
@@ -113,7 +125,13 @@ Let Ri = Rf = 10 KΩ
  
   **LT SPICE**
   **CIRCUIT and Waveform**
-  
+   <img width="716" height="1100" alt="image" src="https://github.com/user-attachments/assets/6ac56ef5-130b-4ff6-afeb-1400bd55c5cc" />
+ <img width="716" height="1020" alt="image" src="https://github.com/user-attachments/assets/96da89a6-6046-4203-8616-36193323aed5" />
+ <img width="720" height="972" alt="WhatsApp Image 2026-12-07 at 4 06 19 PM" src="https://github.com/user-attachments/assets/8afe87b0-96f6-4f1a-be51-7e5cd70fa63c"/>
+ <img width="465" height="627" alt="image" src="https://github.com/user-attachments/assets/1470f1a5-904e-4e4e-ab97-7548069bed30" />
+ <img width="716" height="936" alt="image" src="https://github.com/user-attachments/assets/17f2f68a-1e15-4779-9e35-d218c0ae2771" />
+ <img width="716" height="1132" alt="image" src="https://github.com/user-attachments/assets/69212e87-52c4-497c-b5c1-71d3dc6e1d51" />
+
 
 **RESULT:**
 Thus the Active Low pass, High pass and Band Pass Filters are designed and simulated performance was successfully tested using op-amp IC 741 and LT SPICE.
