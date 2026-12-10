@@ -124,7 +124,24 @@ Let Ri = Rf = 10 KΩ
  
   **LT SPICE**
   **CIRCUIT and Waveform**
-  
+   **LOW PASS FILTER**
+
+  <img width="662" height="360" alt="image" src="https://github.com/user-attachments/assets/ffdfb2fe-c66a-4f64-90e9-b35cbe89ca60" />
+
+  <img width="465" height="627" alt="image" src="https://github.com/user-attachments/assets/33e32d26-f2ad-4549-8edd-94d42d21c48e" />
+
+ **HIGH PASS FILTER**
+
+ <img width="657" height="370" alt="image" src="https://github.com/user-attachments/assets/969a646a-6974-4ba7-9a7f-202199c4dec8" />
+
+<img width="716" height="936" alt="image" src="https://github.com/user-attachments/assets/5ddf997e-35a9-47c3-849d-e2d886ca1bfd" />
+
+**BAND PASS FILTER**
+
+<img width="665" height="340" alt="image" src="https://github.com/user-attachments/assets/38879309-c75d-4a7a-9e5b-d4a6b586e781" />
+
+<img width="716" height="1132" alt="image" src="https://github.com/user-attachments/assets/ae8661db-b197-41c1-8023-883617a50b73" />
+
 
 **RESULT:**
 Thus the Active Low pass, High pass and Band Pass Filters are designed and simulated performance was successfully tested using op-amp IC 741 and LT SPICE.
